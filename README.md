@@ -34,13 +34,13 @@ Zero cloud. Zero internet. Zero login. Zero pairing code. No `.onnx` model requi
 
 ---
 
-## Ready-to-Use Releases (`releases/`)
+## Ready-to-Use Downloads ([GitHub Release `v1.0.0`](https://github.com/Ti838/ZELTA/releases/tag/v1.0.0))
 
-| App | File | Size | Description |
+| App | Direct Download | Size | Description |
 | --- | --- | --- | --- |
-| **Zelta Server** (Windows PC) | [`releases/ZeltaServer.exe`](releases/ZeltaServer.exe) | `~80 MB` | Standalone control center with bundled `onnxruntime` + `OpenCV`, live camera preview, 4-tile telemetry KPIs, auto-guiding Next-Step banner, `Auto-Allow Firewall`, `PC beep`, and all 5 built-in servers |
-| **Zelta** (Android Phone) | [`releases/Zelta.apk`](releases/Zelta.apk) | `51.8 MB` | Flutter Material 3 parental alert app with silent-mode `USAGE_ALARM` siren, lock-screen `DANGER` wake, smart Setup Checklist Gate, live Next-Step strip, `4x` snapshot zoom, and Alert History |
-| **Orange Pi Guide** | [`docs/ORANGE_PI_OFFLINE_GUIDE.md`](docs/ORANGE_PI_OFFLINE_GUIDE.md) | — | Step-by-step Debian setup, low-latency camera flags, and `systemd` boot auto-start |
+| **Zelta Server** (Windows PC) | [**Download `ZeltaServer.exe`**](https://github.com/Ti838/ZELTA/releases/download/v1.0.0/ZeltaServer.exe) | `80.3 MB` | Standalone control center with bundled `onnxruntime` + `OpenCV`, Obsidian command-center UI, live camera preview, 4-tile telemetry KPIs, Next-Step banner, `Auto-Allow Firewall`, `PC beep`, and all 5 built-in servers |
+| **Zelta** (Android Phone) | [**Download `Zelta.apk`**](https://github.com/Ti838/ZELTA/releases/download/v1.0.0/Zelta.apk) | `51.8 MB` | Flutter Material 3 alert app (Obsidian theme) with silent-mode `USAGE_ALARM` siren, lock-screen `DANGER` wake, Setup Checklist Gate, live Next-Step strip, `4x` snapshot zoom, and Alert History |
+| **Orange Pi Guide** | [**`ORANGE_PI_OFFLINE_GUIDE.md`**](docs/ORANGE_PI_OFFLINE_GUIDE.md) | — | Step-by-step Debian offline setup, low-latency camera flags, and `systemd` boot auto-start |
 
 ---
 
@@ -64,9 +64,7 @@ Smart payload parser accepts standard JSON (`{"level":"DANGER","text":"...","dis
 
 ```text
 ZeltaAndroid/
-├── releases/                           # Final ready-to-install binaries
-│   ├── Zelta.apk                       #   Android phone app (Flutter Material 3)
-│   └── ZeltaServer.exe                 #   Windows PC server app (PyInstaller standalone)
+├── releases/                           # Local binaries (gitignored; download from GitHub Releases)
 ├── lib/                                # Zelta Android app source (Dart / Flutter)
 │   ├── main.dart                       #   App root, NavigationBar (Monitor / History / Settings)
 │   ├── core/
@@ -119,8 +117,7 @@ ZeltaAndroid/
 │   ├── START_ZELTA_SERVER.bat          #   Launch directly from Python
 │   ├── INSTALL_ZELTA_SERVER.bat        #   One-click Windows installer + shortcuts
 │   ├── build_exe.bat                   #   Rebuild standalone ZeltaServer.exe
-│   ├── requirements-desktop.txt        #   Optional desktop packaging / ONNX deps
-│   └── dist/ZeltaServer.exe            #   Compiled PyInstaller output
+│   └── requirements-desktop.txt        #   Optional desktop packaging / ONNX deps
 ├── pi/
 │   └── pi_sender.py                    # Orange Pi Zero 3 (Debian) USB webcam sender
 ├── docs/
@@ -134,7 +131,7 @@ ZeltaAndroid/
 ## Quick Start (3 Steps)
 
 ### 1. Laptop — Start `Zelta Server`
-- Double-click **`Zelta Server`** on your Desktop (or [`releases/ZeltaServer.exe`](releases/ZeltaServer.exe)).
+- Download [**`ZeltaServer.exe`**](https://github.com/Ti838/ZELTA/releases/download/v1.0.0/ZeltaServer.exe) (or run `server\INSTALL_ZELTA_SERVER.bat` for Desktop & Start Menu shortcuts), then open **`Zelta Server`**.
 - Follow the live **Next-Step banner** at the top:
   1. Click **Choose Model File** to load your `.onnx` model *(Zelta Segmentation or YOLOv8 `.onnx`)*.
   2. Click **Auto-Allow Firewall** *(first time only)*.
@@ -142,7 +139,7 @@ ZeltaAndroid/
   4. Click **Copy IP** in the **Connect Your Phone** card.
 
 ### 2. Android Phone — Install & Watch `Zelta`
-- Copy and install [`releases/Zelta.apk`](releases/Zelta.apk).
+- Download and install [**`Zelta.apk`**](https://github.com/Ti838/ZELTA/releases/download/v1.0.0/Zelta.apk).
 - Connect to the **same Wi-Fi / hotspot** as the laptop.
 - Open **Zelta** → allow the auto-prompted permissions (`Notifications`, `Lock-screen danger wake`, `Background running`) → **Settings** → pick any mode (`HTTP`, `WS`, `MQTT`, `SSE`, or `TCP`) → paste IP → **Save Settings** → **Start Watching**.
 
