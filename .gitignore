@@ -1,0 +1,60 @@
+﻿# Miscellaneous
+*.class
+*.log
+*.pyc
+*.pyo
+*.pyd
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ / IDE
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter / Dart / Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+app.*.symbols
+app.*.map.json
+.widget_preview/
+
+# Android build artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.gradle/
+/android/local.properties
+
+# Python / PyInstaller / Desktop runtime
+__pycache__/
+*.py[cod]
+server/build/
+server/dist/
+server/*.spec
+zelta_config.json
+zelta_server_config.json
+
+# Large binary releases (upload to GitHub Releases instead of Git history)
+releases/*.apk
+releases/*.exe
+
+# Trained ML model weights (keep local)
+*.onnx
+*.pt
+*.pth
+*.tflite

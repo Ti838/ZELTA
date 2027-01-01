@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Zelta Official Mark: Rescue Beacon Drop (exact match with server/zelta_logo.png) -->
+    <!-- Bottom-right white arc -->
+    <path
+        android:pathData="M76.11,60.34 A23.0,23.0 0 0,1 60.34,76.11"
+        android:strokeWidth="5.8"
+        android:strokeColor="#F4F7FB"
+        android:fillColor="#00000000" />
+    <!-- Bottom-left ocean blue arc -->
+    <path
+        android:pathData="M47.66,76.11 A23.0,23.0 0 0,1 31.89,60.34"
+        android:strokeWidth="5.8"
+        android:strokeColor="#0EA5E9"
+        android:fillColor="#00000000" />
+    <!-- Top-left white arc -->
+    <path
+        android:pathData="M31.89,47.66 A23.0,23.0 0 0,1 47.66,31.89"
+        android:strokeWidth="5.8"
+        android:strokeColor="#F4F7FB"
+        android:fillColor="#00000000" />
+    <!-- Top-right safety amber alert arc -->
+    <path
+        android:pathData="M60.34,31.89 A23.0,23.0 0 0,1 76.11,47.66"
+        android:strokeWidth="5.8"
+        android:strokeColor="#F59E0B"
+        android:fillColor="#00000000" />
+    <!-- Symmetric aqua-to-azure central water droplet -->
+    <path
+        android:pathData="M54.0,40.97 C59.92,49.66 66.25,55.98 63.88,61.27 C62.3,64.67 58.34,66.25 54.0,66.25 C49.66,66.25 45.7,64.67 44.12,61.27 C41.76,55.98 48.08,49.66 54.0,40.97 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="41"
+                android:endX="54"
+                android:endY="66"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#67E8F9" />
+                <item android:offset="1.0" android:color="#0EA5E9" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
